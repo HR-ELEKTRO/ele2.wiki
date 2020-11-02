@@ -1,42 +1,57 @@
-# Welcome
+# ELE20 Basis Elektrotechniek 2
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+## Introductie
+In deze repository zijn de cursushandleiding, de PowerPoint presentaties, uitwerkingen van het boek, oude tentamens en de lab-opdrachten opgenomen die bij de module ELE20 (Basis Elektrotechniek 2) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
-## Wiki features
+Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+## ELE20 Cursushandleiding
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+[Cursushandleiding ELE20 studiejaar 2020-2021 v0.7](cursushandleiding_ELE20_2020.pdf)
 
-Go ahead and try:
+## Handouts van presentaties
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/ele20.git/wiki
-```
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| TODO Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| TODO Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| TODO Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/ELE20_Week4_slides.pdf)| TODO Presentatie van week 4  |
+| [presentatie_wk5.pdf](presentaties/ELE20_Week5_slides.pdf)| TODO Presentatie van week 5  |
+| [presentatie_wk6.pdf](presentaties/ELE20_Week6_slides.pdf)| TODO Presentatie van week 6  |
+| [presentatie_wk7.pdf](presentaties/ELE20_Week7_slides.pdf)| TODO Presentatie van week 7  |
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+ ## Uitwerkingen opgaven boek Hambley
 
-## Syntax highlighting
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [Hambley H1](opgaven/H1_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 1  |
+| [Hambley H2](opgaven/H2_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 2  |
+| [Hambley H12](opgaven/H12_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 12  |
+| [Hambley H13](opgaven/H13_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 13  |
 
+## Oude tentamens met uitwerkingen
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
+| [ELE20 Tentamen T2 2018 Uitwerkingen](opgaven/T2_2018_ELEELE20_Uitwerking.pdf)| TODO Nog geen uitwerkingen van! |
+| [ELE20 Tentamen HT2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
+| [ELE20 Tentamen HT2 2018 Uitwerkingen](opgaven/T2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
+| [ELE20 Tentamen T2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen T2 2019  |
+| [ELE20 Tentamen T2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerking.pdf)| Oud tentamen T2 2019 uitwerkingen |
+| [ELE20 Tentamen HT2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
+| [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+## Opdrachten Practicum
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [Lab1 Kirchhoff Superpositie Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  |
+| [Lab2 Opamp deel 1](practica/Lab2_Opamp1.pdf)| Labopdracht van week 2  |
+| [Lab3_Opamp deel 2](practica/Lab3_Opamp2.pdf)| Labopdracht van week 3  |
+| [lab4 Transistor als schakelaar](practica/Lab4_Transistor_als_Schakelaar.pdf)| Labopdracht van week 4  |
+| [lab5 Transistor als versterker](practica/Lab5_Transistor_als_Versterker.pdf)| Labopdracht van week 5  |
+| [lab6 Filters](practica/Lab6_Filters.pdf)| Labopdracht van week 6  |
+| [Lab7 AD-Converters](practica/Lab7_ADC.pdf) | Labopdracht van week 7  |
+| Praktijktoets | wordt tijdens de toets uitgedeeld  |
 
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
