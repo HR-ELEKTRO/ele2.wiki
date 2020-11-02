@@ -35,13 +35,13 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
-| [ELE20 Tentamen T2 2018 Uitwerkingen](opgaven/T2_2018_ELEELE20_Uitwerking.pdf)| TODO Nog geen uitwerkingen van! |
-| [ELE20 Tentamen HT2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
-| [ELE20 Tentamen HT2 2018 Uitwerkingen](opgaven/T2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
+| [ELE20 Tentamen T2 2018 Uitwerkingen](opgaven/T2_2018_ELEELE20_Uitwerkingen.pdf)| TODO Nog geen uitwerkingen van! |
+| [ELE20 Tentamen HT2 2018](opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
+| [ELE20 Tentamen HT2 2018 Uitwerkingen](opgaven/HT2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
 | [ELE20 Tentamen T2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen T2 2019  |
-| [ELE20 Tentamen T2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerking.pdf)| Oud tentamen T2 2019 uitwerkingen |
-| [ELE20 Tentamen HT2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
-| [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
+| [ELE20 Tentamen T2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2019 uitwerkingen |
+| [ELE20 Tentamen HT2 2019](opgaven/HT2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
+| [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/HT2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
 
 ## Opdrachten Practicum
 | Pdf | Opmerkingen en verwijzingen |
