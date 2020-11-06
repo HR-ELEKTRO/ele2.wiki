@@ -16,7 +16,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 |---|---|
 | [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1  |
 | [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| TODO Presentatie van week 3  |
+| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3  |
 | [presentatie_wk4.pdf](presentaties/ELE20_Week4_slides.pdf)| TODO Presentatie van week 4  |
 | [presentatie_wk5.pdf](presentaties/ELE20_Week5_slides.pdf)| TODO Presentatie van week 5  |
 | [presentatie_wk6.pdf](presentaties/ELE20_Week6_slides.pdf)| TODO Presentatie van week 6  |
