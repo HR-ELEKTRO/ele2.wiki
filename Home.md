@@ -14,14 +14,14 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3  |
+| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 Kirchhoff |
+| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2 Kirchhoff KVL + KCL |
+| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3 Opamps |
 | [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model  |
 | [presentatie_wk4-2.pdf](presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model  |
-| [presentatie_wk5.pdf](presentaties/ELE20_Week5_C_L.pdf)| Presentatie van week 5  |
-| [presentatie_wk6.pdf](presentaties/ELE20_Week6_slides.pdf)| TODO Presentatie van week 6  |
-| [presentatie_wk7.pdf](presentaties/ELE20_Week7_slides.pdf)| TODO Presentatie van week 7  |
+| [presentatie_wk5.pdf](presentaties/ELE20_Week5_C_L.pdf)| Presentatie van week 5: Spoel en Condensator  |
+| [presentatie_wk6.pdf](presentaties/ELE20_Week6_AC_Complex.pdf)| Presentatie van week 6: Complexe rekenwijze  |
+| [presentatie_wk7.pdf](presentaties/ELE20_Week7_slides.pdf)| TODO Presentatie van week 7: Filters  |
 
  ## Uitwerkingen opgaven boek Hambley
 
