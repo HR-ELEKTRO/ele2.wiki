@@ -31,6 +31,9 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Hambley H2](opgaven/H2_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 2  |
 | [Hambley H12](opgaven/H12_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 12  |
 | [Hambley H13](opgaven/H13_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 13  |
+| | |
+| [Extra opgaven week 5](opgaven/Week5_extra opgaven.pdf)| Extra opgaven week 5 (uitwerkingen in college gedaan)  |
+| [Extra opgaven week 6](opgaven/Week6_extra opgaven.pdf)| Extra opgaven week 6 (uitwerkingen in college gedaan)  |
 
 ## Oude tentamens met uitwerkingen
 | Pdf | Opmerkingen en verwijzingen |
