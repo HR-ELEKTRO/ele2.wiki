@@ -46,6 +46,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE20 Tentamen T2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2019 uitwerkingen |
 | [ELE20 Tentamen HT2 2019](opgaven/HT2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
 | [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/HT2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
+| [ELE20 Tentamen T2 2020](opgaven/T2_2020_ELEELE20.pdf)| Oud tentamen T2 2020  |
+| [ELE20 Tentamen T2 2020 Uitwerkingen](opgaven/T2_2020_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2020 uitwerkingen |
 | | | 
 | [ELE20 proeftoets week 5](opgaven/ProefToets_Week5.pdf)| Proeftoets week 5 |
 | [ELE20 proeftoets week 5 Uitwerkingen](opgaven/ProefToets_Week5_uitwerking.pdf)| Proeftoets week 5 uitwerkingen|
