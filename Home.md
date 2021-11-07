@@ -1,7 +1,7 @@
 # ELE20 Basis Elektrotechniek 2
 
 ## Introductie
-In deze repository zijn de cursushandleiding, de PowerPoint presentaties, uitwerkingen van het boek, oude tentamens en de lab-opdrachten opgenomen die bij de module ELE20 (Basis Elektrotechniek 2) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
+In deze repository zijn de cursushandleiding, de presentaties van de theorielessen, uitwerkingen van het boek, oude tentamens en de praktijkopdrachten opgenomen die bij de module ELE20 (Basis Elektrotechniek 2) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
 Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
