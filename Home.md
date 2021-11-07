@@ -10,11 +10,11 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 [Cursushandleiding ELE20 studiejaar 2021-2022 v0.8](Cursushandleiding_ELE20_2021.pdf)
 
-## Handouts van presentaties
+## Handouts van de presentaties in de theorielessen
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 Kirchhoff | 2020 |
+| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 Kirchhoff | 2021 |
 | [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2 Kirchhoff KVL + KCL | 2020 |
 | [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3 Opamps | 2020 |
 | [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model  | 2020 |
@@ -49,16 +49,21 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE20 Tentamen T2 2020](opgaven/T2_2020_ELEELE20.pdf)| Oud tentamen T2 2020  |
 | [ELE20 Tentamen T2 2020 Uitwerkingen](opgaven/T2_2020_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2020 uitwerkingen |
 
-## Opdrachten Practicum
+## Opdrachten Praktijklessen
+
+Voor het begin van iedere de praktijkles zorg je voor een uitgeprinte versie van de opdracht.
+Alle aantekeningen die je handgeschreven op deze print maakt mag je gebruiken tijdens de praktijktoets. 
+Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opdracht zodat je de tijd in het praktijklokaal nuttig kunt besteden.
+
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
 | [Lab1 Kirchhoff Superpositie Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  | 2021 |
 | [Lab2 Diode en Gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | Nog niet beschikbaar |
 | [Lab3 Opamp deel 1](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | Nog niet beschikbaar |
 | [Lab4 Opamp deel 2](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | Nog niet beschikbaar |
-| [lab5 Transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | Nog niet beschikbaar |
-| [lab6 Transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6  | Nog niet beschikbaar |
-| [lab7 Filters](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
+| [Lab5 Transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | Nog niet beschikbaar |
+| [Lab6 Transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6  | Nog niet beschikbaar |
+| [Lab7 Filters](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
 | [Lab8 AD-Converters](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | Nog niet beschikbaar |
 
 
