@@ -58,7 +58,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
 | [Lab1 Kirchhoff Superpositie Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  | 2021 |
-| [Lab2 Diode en Gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | Nog niet beschikbaar |
+| [Lab2 Diode en Gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | 2021 |
 | [Lab3 Opamp deel 1](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | Nog niet beschikbaar |
 | [Lab4 Opamp deel 2](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | Nog niet beschikbaar |
 | [Lab5 Transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | Nog niet beschikbaar |
