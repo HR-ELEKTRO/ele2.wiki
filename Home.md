@@ -15,7 +15,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
 | [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 Kirchhoff | 2021 |
-| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2 Kirchhoff KVL + KCL | 2020 |
+| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2 Kirchhoff KVL + KCL | 2021 |
 | [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3 Opamps | 2020 |
 | [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model  | 2020 |
 | [presentatie_wk4-2.pdf](presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model  | 2020 |
@@ -59,7 +59,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 |---|---|---|
 | [Lab1 Kirchhoff Superpositie Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  | 2021 |
 | [Lab2 Diode en Gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | 2021 |
-| [Lab3 Opamp deel 1](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | Nog niet beschikbaar |
+| [Lab3 Opamp deel 1](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | 2021 |
 | [Lab4 Opamp deel 2](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | Nog niet beschikbaar |
 | [Lab5 Transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | Nog niet beschikbaar |
 | [Lab6 Transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6  | Nog niet beschikbaar |
