@@ -14,7 +14,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 - Kirchhoff KVL + KCL, Knooppuntmethode | 2021 |
+| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)| Presentatie van week 1 - Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode | 2021 |
 | [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)| Presentatie van week 2 - Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties | 2021 |
 | [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)| Presentatie van week 3 - Opamps | 2020 |
 | [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model | 2020 |
