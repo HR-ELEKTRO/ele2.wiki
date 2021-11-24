@@ -66,4 +66,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
 | [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | Nog niet beschikbaar |
 
+## Extra studiemateriaal:
 
+- Video's: 
+    - Halfgeleider materiaal en werking van diode: [halfgeleider+diode](https://www.youtube.com/watch?v=Xhu7NzRpgCU&t=2s)
