@@ -69,4 +69,5 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 ## Extra studiemateriaal:
 
 - Video's: 
-    - Halfgeleider materiaal en werking van diode: [halfgeleider+diode](https://www.youtube.com/watch?v=Xhu7NzRpgCU&t=2s)
+    - [Maken van en werking halfgeleider materiaal](https://www.youtube.com/watch?v=Xhu7NzRpgCU&t=2s)
+    - [Werking van diode](https://youtu.be/Xhu7NzRpgCU?t=197)
