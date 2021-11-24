@@ -68,6 +68,13 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 
 ## Extra studiemateriaal:
 
-- Video's: 
-    - [Maken van en werking halfgeleider materiaal](https://www.youtube.com/watch?v=Xhu7NzRpgCU&t=2s)
-    - [Werking van diode](https://youtu.be/Xhu7NzRpgCU?t=197)
+- Video's:
+    - Kanaal van [Jeroen Bruijstens](https://www.youtube.com/c/JeroenBruijstens/playlists) met afspeellijst over [Elektriciteit](https://www.youtube.com/playlist?list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R):
+        - [Elektronen en Lading](https://www.youtube.com/watch?v=499Nob0PqcQ&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=1)
+        - [Stroomsterkte en spanning](https://www.youtube.com/watch?v=0IcqiwQQd90&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=2)
+        - [Weerstand, geleidbaarheid en wet van ohm](https://www.youtube.com/watch?v=ib00PYOKUVc&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=3)
+        - [Serie en parallel 1](https://www.youtube.com/watch?v=ib00PYOKUVc&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=5)
+        - [Serie en parallel 2](https://www.youtube.com/watch?v=ib00PYOKUVc&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=6)
+        - [Serie en parallel 3](https://www.youtube.com/watch?v=upA_I_1lZSY&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=8)
+        - [Halfgeleiders en pn-verbinding](https://www.youtube.com/watch?v=upA_I_1lZSY&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=9):
+            - [Werking van diode](https://youtu.be/Xhu7NzRpgCU?t=197)
