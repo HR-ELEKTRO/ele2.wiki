@@ -78,3 +78,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
         - [Serie en parallel 3](https://www.youtube.com/watch?v=upA_I_1lZSY&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=8)
         - [Halfgeleiders en pn-verbinding](https://www.youtube.com/watch?v=upA_I_1lZSY&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=9):
             - [Werking van diode](https://youtu.be/Xhu7NzRpgCU?t=197)
+	- Kanaal van [Dave Jones, EEVBlog](https://www.youtube.com/channel/UC2DjFE7Xf11URZqWBigcVOQ)
+		- [Electronics Fundamentals: Voltage Dividers (Spanningsdeling, stroomdeling, Norton en Thevenin in theorie en praktijk](https://www.youtube.com/watch?v=xSRe_4TQbuo)
+		- [DC Voltage & Current Source Theory (Norton en Thevenin, theorie en praktijk)](https://www.youtube.com/watch?v=AQK7RyecVW0)
+		- [OpAmps Tutorial - What is an Operational Amplifier? (Theorie en praktijk](https://www.youtube.com/watch?v=7FYHt5XviKc)
