@@ -57,14 +57,16 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [Lab1: Kirchhoff, superpositie en Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  | 2021 |
-| [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | 2021 |
-| [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | 2021 |
-| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | 2021 |
-| [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | Nog niet beschikbaar |
+| [Lab1: Kirchhoff, superpositie en Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf)| Labopdracht van week 1  | 2021_v2 |
+| [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)| Labopdracht van week 2  | 2021_v2* |
+| [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)| Labopdracht van week 3  | 2021_v2* |
+| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | 2021_v2* |
+| [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | 2021 |
 | [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6  | Nog niet beschikbaar |
 | [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
 | [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | Nog niet beschikbaar |
+
+* De versies gelabeld met v2 bevatten geen inhoudelijke verandering, maar wel correcties van spelfouten ten opichte van de eerdere versie. Daarnaast hebben deze versies gekleurde klikbare verwijzingen naar figuren, tabellen en schakelingen.
 
 ## Extra studiemateriaal:
 
