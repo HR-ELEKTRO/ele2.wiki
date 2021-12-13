@@ -66,9 +66,10 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
 | [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | Nog niet beschikbaar |
 
-* De versies gelabeld met v2 bevatten geen grote inhoudelijke veranderingen, 
+\* De versies gelabeld met v2 bevatten geen grote inhoudelijke veranderingen, 
 maar wel correcties van spelfouten ten opzichte van de eerdere versie. Daarnaast hebben deze versies gekleurde klikbare verwijzingen naar figuren, tabellen en schakelingen.
-** Plaats de twee bestanden TIP122.sub en TIP122.asy in dezelfde map als waar je de simulatie hebt opgeslagen. 
+
+\*\* Plaats de twee bestanden TIP122.sub en TIP122.asy in dezelfde map als waar je de simulatie hebt opgeslagen. 
 In het venster waar je een component kunt toevoegen (F2) kun je bovenin kiezen uit de standaard LTspice bibliotheek of de map waar je simulatie is opgeslagen. 
 Je zou de TIP122 nu moeten kunnen toevoegen.
 
