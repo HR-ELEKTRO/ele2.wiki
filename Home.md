@@ -63,7 +63,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)| Labopdracht van week 4  | 2021_v2* |
 | [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | 2021 |
 | [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](practica/LTSpice/TIP122.zip)** | 2021 |
-| [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | Nog niet beschikbaar |
+| [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | 2021 |
 | [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | Nog niet beschikbaar |
 
 \* De versies gelabeld met v2 bevatten geen grote inhoudelijke veranderingen, 
