@@ -64,7 +64,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)| Labopdracht van week 5  | 2021 |
 | [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)| Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](practica/LTSpice/TIP122.zip)** | 2021 |
 | [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)| Labopdracht van week 7  | 2021 |
-| [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Optioneel***: Labopdracht van week 8  | 2020 |
+| [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf) | Labopdracht van week 8  | 2020 |
 
 \* De versies gelabeld met v2 bevatten geen grote inhoudelijke veranderingen, 
 maar wel correcties van spelfouten ten opzichte van de eerdere versie. Daarnaast hebben deze versies gekleurde klikbare verwijzingen naar figuren, tabellen en schakelingen.
@@ -72,8 +72,6 @@ maar wel correcties van spelfouten ten opzichte van de eerdere versie. Daarnaast
 \*\* Plaats de twee bestanden TIP122.sub en TIP122.asy in dezelfde map als waar je de simulatie hebt opgeslagen. 
 In het venster waar je een component kunt toevoegen (F2) kun je bovenin kiezen uit de standaard LTspice bibliotheek of de map waar je simulatie is opgeslagen. 
 Je zou de TIP122 nu moeten kunnen toevoegen.
-
-\*\*\* De labopdracht van week 8 is vanwege de coronasituatie in cursusjaar 2021-2022 optioneel en hoeft niet te worden afgetekend.
 
 ## Extra studiemateriaal:
 
