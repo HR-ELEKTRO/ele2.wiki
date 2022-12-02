@@ -74,7 +74,8 @@ In het venster waar je een component kunt toevoegen (F2) kun je bovenin kiezen u
 Je zou de TIP122 nu moeten kunnen toevoegen.
 
 ## Extra studiemateriaal:
-
+- Anki Flashcards
+	- [Flascards week 1&2](anki/ELE20_Basis.apkg)
 - Video's:
     - Kanaal van [Jeroen Bruijstens](https://www.youtube.com/c/JeroenBruijstens/playlists) met afspeellijst over [Elektriciteit](https://www.youtube.com/playlist?list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R):
         - [Elektronen en Lading](https://www.youtube.com/watch?v=499Nob0PqcQ&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=1)
