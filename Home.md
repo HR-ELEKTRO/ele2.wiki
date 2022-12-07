@@ -38,6 +38,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Oude tentamens met uitwerkingen
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
+| [Proeftoets week 5](opgaven/ProefToets_Week5.pdf)| Proeftoets week 5  |
 | [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
 | ELE20 Tentamen T2 2018 Uitwerkingen | TODO Nog geen uitwerkingen van! |
 | [ELE20 Tentamen HT2 2018](opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
