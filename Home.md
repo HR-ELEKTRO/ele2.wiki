@@ -90,5 +90,6 @@ Je zou de TIP122 nu moeten kunnen toevoegen.
 		- [Electronics Fundamentals: Voltage Dividers (Spanningsdeling, stroomdeling, Norton en Thevenin in theorie en praktijk](https://www.youtube.com/watch?v=xSRe_4TQbuo)
 		- [DC Voltage & Current Source Theory (Norton en Thevenin, theorie en praktijk)](https://www.youtube.com/watch?v=AQK7RyecVW0)
 		- [OpAmps Tutorial - What is an Operational Amplifier? (Theorie en praktijk](https://www.youtube.com/watch?v=7FYHt5XviKc)
+    - Afspeellijst van [The organic chemistry tutor](https://www.youtube.com/watch?v=uXr4lXYjXuU&list=PL0o_zxa4K1BV9E-N8tSExU1djL6slnjbL)
     - Overig
         - [Verdiepende uitleg over elektriciteit](https://www.youtube.com/watch?v=X_crwFuPht4)
