@@ -14,7 +14,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)          | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode | 2021 |
+| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)          | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode | 2024 |
 | [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)          | Presentatie van week 2: Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties                                    | 2021 |
 | [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)          | Presentatie van week 3: Opamps                                                                                                    | 2021 |
 | [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model                                                                          | 2020 |
@@ -90,3 +90,6 @@ Je zou de TIP122 nu moeten kunnen toevoegen.
 		- [Electronics Fundamentals: Voltage Dividers (Spanningsdeling, stroomdeling, Norton en Thevenin in theorie en praktijk](https://www.youtube.com/watch?v=xSRe_4TQbuo)
 		- [DC Voltage & Current Source Theory (Norton en Thevenin, theorie en praktijk)](https://www.youtube.com/watch?v=AQK7RyecVW0)
 		- [OpAmps Tutorial - What is an Operational Amplifier? (Theorie en praktijk](https://www.youtube.com/watch?v=7FYHt5XviKc)
+    - Afspeellijst van [The organic chemistry tutor](https://www.youtube.com/watch?v=uXr4lXYjXuU&list=PL0o_zxa4K1BV9E-N8tSExU1djL6slnjbL)
+    - Overig
+        - [Verdiepende uitleg over elektriciteit](https://www.youtube.com/watch?v=X_crwFuPht4)
