@@ -36,10 +36,16 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Extra opgaven week 6](opgaven/Week6_extra opgaven.pdf)| Extra opgaven week 6 |
 
 ## Oude tentamens met uitwerkingen
+Let op: Als voorbereiding op het tentamen maak je eerst de huiswerkopgaven uit Hambley.
+Deze tentamens zijn slechts bedoeld als een extra oefening.
+De opgaven van het tentamen van dit jaar kunnen ook andere delen van de lesstof bevatten dan onderstaande tentamens.
+Zie de cursushandleiding voor een overzicht van de volledige lesstof van dit studiejaar.
+
+Let op: De uitwerkingen kunnen fouten bevatten of onvolledig zijn.
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
-|  ELE20 Tentamen T2 2018 Uitwerkingen | TODO Nog geen uitwerkingen van! |
+|  ELE20 Tentamen T2 2018 Uitwerkingen | Geen uitwerking beschikbaar! |
 | [ELE20 Tentamen HT2 2018](opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
 | [ELE20 Tentamen HT2 2018 Uitwerkingen](opgaven/HT2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
 | [ELE20 Tentamen T2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen T2 2019  |
@@ -48,6 +54,13 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/HT2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
 | [ELE20 Tentamen T2 2020](opgaven/T2_2020_ELEELE20.pdf)| Oud tentamen T2 2020  |
 | [ELE20 Tentamen T2 2020 Uitwerkingen](opgaven/T2_2020_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2020 uitwerkingen |
+| [ELE20 Tentamen T2 2021](opgaven/T2_2021_ELEELE20.pdf)| Oud tentamen T2 2021  |
+| [ELE20 Tentamen T2 2021 Uitwerkingen](opgaven/T2_2021_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2021 uitwerkingen |
+| [ELE20 Tentamen T2 2022](opgaven/T2_2022_ELEELE20.pdf)| Oud tentamen T2 2022  |
+| [ELE20 Tentamen T2 2022 Uitwerkingen](opgaven/T2_2022_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2022 uitwerkingen |
+| [ELE20 Tentamen T2 2023](opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
+| [ELE20 Tentamen T2 2023 Uitwerkingen](opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
+
 
 ## Opdrachten Praktijklessen
 
