@@ -42,6 +42,7 @@ De opgaven van het tentamen van dit jaar kunnen ook andere delen van de lesstof 
 Zie de cursushandleiding voor een overzicht van de volledige lesstof van dit studiejaar.
 
 Let op: De uitwerkingen kunnen fouten bevatten of onvolledig zijn.
+
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
