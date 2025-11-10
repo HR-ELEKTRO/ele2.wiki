@@ -41,7 +41,7 @@ Deze tentamens zijn slechts bedoeld als een extra oefening.
 De opgaven van het tentamen van dit jaar kunnen ook andere delen van de lesstof bevatten dan onderstaande tentamens.
 Zie de cursushandleiding voor een overzicht van de volledige lesstof van dit studiejaar.
 
-Let op: De uitwerkingen kunnen fouten bevatten of onvolledig zijn.
+Let op: De uitwerkingen kunnen ontbreken, fouten bevatten of onvolledig zijn.
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
@@ -62,6 +62,7 @@ Let op: De uitwerkingen kunnen fouten bevatten of onvolledig zijn.
 | [ELE20 Tentamen T2 2023](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
 | [ELE20 Tentamen T2 2023 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
 
+Let op: De uitwerkingen kunnen ontbreken, fouten bevatten of onvolledig zijn.
 
 ## Opdrachten Praktijklessen
 
