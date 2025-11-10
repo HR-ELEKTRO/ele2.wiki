@@ -8,30 +8,30 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE20 Cursushandleiding
 
-[Cursushandleiding ELE20 studiejaar 2021-2022 v0.8](Cursushandleiding_ELE20_2021.pdf)
+[Cursushandleiding ELE20 studiejaar 2025-2026 v0.9](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/Cursushandleiding_ELE20_2025-2026.pdf)
 
 ## Handouts van de presentaties in de theorielessen
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [presentatie_wk1.pdf](presentaties/ELE20_Week1_slides.pdf)          | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode | 2024 |
-| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)          | Presentatie van week 2: Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties                                    | 2021 |
-| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)          | Presentatie van week 3: Opamps                                                                                                    | 2021 |
-| [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model                                                                          | 2020 |
-| [presentatie_wk4-2.pdf](presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model                                                                          | 2020 |
-| [presentatie_wk5.pdf](presentaties/ELE20_Week5_C_L.pdf)             | Presentatie van week 5: Eigenschappen Spoel en Condensator                                                                        | 2020 |
-| [presentatie_wk6.pdf](presentaties/ELE20_Week6_AC_Complex.pdf)      | Presentatie van week 6: Complexe rekenwijze                                                                                       | 2020 |
-| [presentatie_wk7.pdf](presentaties/ELE20_Week7_Filters.pdf)         | Presentatie van week 7: Filters                                                                                                   | 2020 | 
+| [presentatie_wk1.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week1_slides.pdf)          | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode | 2024 |
+| [presentatie_wk2.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week2_slides.pdf)          | Presentatie van week 2: Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties                                    | 2021 |
+| [presentatie_wk3.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week3_slides.pdf)          | Presentatie van week 3: Opamps                                                                                                    | 2021 |
+| [presentatie_wk4-1.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model                                                                          | 2020 |
+| [presentatie_wk4-2.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model                                                                          | 2020 |
+| [presentatie_wk5.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week5_C_L.pdf)             | Presentatie van week 5: Eigenschappen Spoel en Condensator                                                                        | 2020 |
+| [presentatie_wk6.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week6_AC_Complex.pdf)      | Presentatie van week 6: Complexe rekenwijze                                                                                       | 2020 |
+| [presentatie_wk7.pdf](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/presentaties/ELE20_Week7_Filters.pdf)         | Presentatie van week 7: Filters                                                                                                   | 2020 | 
 
 ## Uitwerkingen opgaven boek Hambley
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [Hambley H1](opgaven/H1_Uitwerkingen.pdf)  | Uitwerkingen opgaven Hoofdstuk 1  |
-| [Hambley H2](opgaven/H2_Uitwerkingen.pdf)  | Uitwerkingen opgaven Hoofdstuk 2  |
-| [Hambley H12](opgaven/H12_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 12 |
-| [Hambley H13](opgaven/H13_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 13 |
-| [Proeftoets week 5](opgaven/ProefToets_Week5_uitwerking.pdf)| Uitwerkingen proeftoets week 5 |
+| [Hambley H1](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/H1_Uitwerkingen.pdf)  | Uitwerkingen opgaven Hoofdstuk 1  |
+| [Hambley H2](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/H2_Uitwerkingen.pdf)  | Uitwerkingen opgaven Hoofdstuk 2  |
+| [Hambley H12](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/H12_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 12 |
+| [Hambley H13](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/H13_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 13 |
+| [Proeftoets week 5](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/ProefToets_Week5_uitwerking.pdf)| Uitwerkingen proeftoets week 5 |
 | [Extra opgaven week 5](opgaven/Week5_extra opgaven.pdf)| Extra opgaven week 5 |
 | [Extra opgaven week 6](opgaven/Week6_extra opgaven.pdf)| Extra opgaven week 6 |
 
@@ -45,22 +45,22 @@ Let op: De uitwerkingen kunnen fouten bevatten of onvolledig zijn.
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
+| [ELE20 Tentamen T2 2018](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  |
 |  ELE20 Tentamen T2 2018 Uitwerkingen | Geen uitwerking beschikbaar! |
-| [ELE20 Tentamen HT2 2018](opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
-| [ELE20 Tentamen HT2 2018 Uitwerkingen](opgaven/HT2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
-| [ELE20 Tentamen T2 2019](opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen T2 2019  |
-| [ELE20 Tentamen T2 2019 Uitwerkingen](opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2019 uitwerkingen |
-| [ELE20 Tentamen HT2 2019](opgaven/HT2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
-| [ELE20 Tentamen HT2 2019 Uitwerkingen](opgaven/HT2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
-| [ELE20 Tentamen T2 2020](opgaven/T2_2020_ELEELE20.pdf)| Oud tentamen T2 2020  |
-| [ELE20 Tentamen T2 2020 Uitwerkingen](opgaven/T2_2020_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2020 uitwerkingen |
-| [ELE20 Tentamen T2 2021](opgaven/T2_2021_ELEELE20.pdf)| Oud tentamen T2 2021  |
-| [ELE20 Tentamen T2 2021 Uitwerkingen](opgaven/T2_2021_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2021 uitwerkingen |
-| [ELE20 Tentamen T2 2022](opgaven/T2_2022_ELEELE20.pdf)| Oud tentamen T2 2022  |
-| [ELE20 Tentamen T2 2022 Uitwerkingen](opgaven/T2_2022_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2022 uitwerkingen |
-| [ELE20 Tentamen T2 2023](opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
-| [ELE20 Tentamen T2 2023 Uitwerkingen](opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
+| [ELE20 Tentamen HT2 2018](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  |
+| [ELE20 Tentamen HT2 2018 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/HT2_2018_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2018 uitwerkingen |
+| [ELE20 Tentamen T2 2019](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2019_ELEELE20.pdf)| Oud tentamen T2 2019  |
+| [ELE20 Tentamen T2 2019 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2019 uitwerkingen |
+| [ELE20 Tentamen HT2 2019](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/HT2_2019_ELEELE20.pdf)| Oud tentamen HT2 2019  |
+| [ELE20 Tentamen HT2 2019 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/HT2_2019_ELEELE20_Uitwerkingen.pdf)| Oud tentamen HT2 2019 uitwerkingen |
+| [ELE20 Tentamen T2 2020](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2020_ELEELE20.pdf)| Oud tentamen T2 2020  |
+| [ELE20 Tentamen T2 2020 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2020_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2020 uitwerkingen |
+| [ELE20 Tentamen T2 2021](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2021_ELEELE20.pdf)| Oud tentamen T2 2021  |
+| [ELE20 Tentamen T2 2021 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2021_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2021 uitwerkingen |
+| [ELE20 Tentamen T2 2022](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2022_ELEELE20.pdf)| Oud tentamen T2 2022  |
+| [ELE20 Tentamen T2 2022 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2022_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2022 uitwerkingen |
+| [ELE20 Tentamen T2 2023](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
+| [ELE20 Tentamen T2 2023 Uitwerkingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
 
 
 ## Opdrachten Praktijklessen
@@ -71,14 +71,14 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [Lab1: Kirchhoff, superpositie en Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf) | Labopdracht van week 1 | 2023 |
-| [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2021 |
-| [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2021 |
-| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2021 |
-| [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2021 |
-| [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)              | Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](practica/LTSpice/TIP122.zip)* | 2021 |
-| [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)    | Labopdracht van week 7 | 2021 |
-| [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf)                     | Labopdracht van week 8 | 2020 |
+| [Lab1: Kirchhoff, superpositie en Thevenin](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf) | Labopdracht van week 1 | 2023 |
+| [Lab2: De diode en de gelijkrichter](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2021 |
+| [Lab3: De opamp deel 1 - Basisschakelingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2021 |
+| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2021 |
+| [Lab5: De transistor als schakelaar](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2021 |
+| [Lab6: De transistor als versterker](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab6_Transistor_als_Versterker.pdf)              | Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/LTSpice/TIP122.zip)* | 2021 |
+| [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab7_Filters.pdf)    | Labopdracht van week 7 | 2021 |
+| [Lab8: Een simpele analoog naar digitaal converter](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab8_ADC.pdf)                     | Labopdracht van week 8 | 2020 |
 
 
 \* Plaats de twee bestanden TIP122.sub en TIP122.asy in dezelfde map als waar je de simulatie hebt opgeslagen. 
@@ -87,7 +87,7 @@ Je zou de TIP122 nu moeten kunnen toevoegen.
 
 ## Extra studiemateriaal:
 - Anki Flashcards
-	- [Flascards week 1&2](anki/ELE20_Basis.apkg)
+	- [Flascards week 1&2](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/anki/ELE20_Basis.apkg)
 - Video's:
     - Kanaal van [Jeroen Bruijstens](https://www.youtube.com/c/JeroenBruijstens/playlists) met afspeellijst over [Elektriciteit](https://www.youtube.com/playlist?list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R):
         - [Elektronen en Lading](https://www.youtube.com/watch?v=499Nob0PqcQ&list=PL7WEHBcaqqezPeZ916nm_SMjPAwrJkg4R&index=1)
