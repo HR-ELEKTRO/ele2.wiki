@@ -73,7 +73,7 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
 | [Lab1: Kirchhoff, superpositie en Thevenin](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf) | Labopdracht van week 1 | 2023 |
-| [Lab2: De diode en de gelijkrichter](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2021 |
+| [Lab2: De diode en de gelijkrichter](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2025 |
 | [Lab3: De opamp deel 1 - Basisschakelingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2021 |
 | [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2021 |
 | [Lab5: De transistor als schakelaar](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2021 |
