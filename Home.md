@@ -45,6 +45,10 @@ Let op: De uitwerkingen kunnen ontbreken, fouten bevatten of onvolledig zijn.
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
+| [ELE20 Tentamen T2 2023](opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
+| [ELE20 Tentamen T2 2023 Uitwerkingen](opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
+
+
 <!--- | [ELE20 Tentamen T2 2018](opgaven/T2_2018_ELEELE20.pdf)| Oud tentamen T2 2018  | -->
 <!--- |  ELE20 Tentamen T2 2018 Uitwerkingen | Geen uitwerking beschikbaar! | -->
 <!--- | [ELE20 Tentamen HT2 2018](opgaven/HT2_2018_ELEELE20.pdf)| Oud tentamen HT2 2018  | -->
@@ -59,8 +63,7 @@ Let op: De uitwerkingen kunnen ontbreken, fouten bevatten of onvolledig zijn.
 <!--- | [ELE20 Tentamen T2 2021 Uitwerkingen](opgaven/T2_2021_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2021 uitwerkingen | -->
 <!--- | [ELE20 Tentamen T2 2022](opgaven/T2_2022_ELEELE20.pdf)| Oud tentamen T2 2022  | -->
 <!--- | [ELE20 Tentamen T2 2022 Uitwerkingen](opgaven/T2_2022_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2022 uitwerkingen | -->
-| [ELE20 Tentamen T2 2023](opgaven/T2_2023_ELEELE20.pdf)| Oud tentamen T2 2023  |
-| [ELE20 Tentamen T2 2023 Uitwerkingen](opgaven/T2_2023_ELEELE20_Uitwerkingen.pdf)| Oud tentamen T2 2023 uitwerkingen |
+
 
 Let op: De uitwerkingen kunnen ontbreken, fouten bevatten of onvolledig zijn.
 
