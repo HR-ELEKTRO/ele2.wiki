@@ -1,4 +1,6 @@
-# ELE2 Basis Elektrotechniek 2
+<!--- # ELE2 Basis Elektrotechniek 2 --->
+
+![ELE2 Basis Elektrotechniek 2](ele2-2.png)
 
 ## Introductie
 In deze repository zijn de cursushandleiding, de presentaties van de theorielessen, uitwerkingen van het boek, oude tentamens en de praktijkopdrachten opgenomen die bij de module ELE2 (Basis Elektrotechniek 2) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
