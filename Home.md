@@ -3,10 +3,10 @@
 ![ELE2 Basis Elektrotechniek 2](ele2-2.png)
 
 ## Introductie
-In deze repository zijn de cursushandleiding, de presentaties van de theorielessen, uitwerkingen van het boek, oude tentamens en de praktijkopdrachten opgenomen die bij de module ELE2 (Basis Elektrotechniek 2) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
+In deze repository zijn de cursushandleiding, de presentaties van de theorielessen, uitwerkingen van het boek, oude tentamens en de praktijkopdrachten opgenomen die bij de module ELE2 (Basis Elektrotechniek 2) van de [https://hrelektrotechniek.bitbucket.io](opleiding Elektrotechniek van de Hogeschool Rotterdam) gebruikt worden.
 
 Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
-De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom!
 
 ## Voor je begint: pas je browserinstellingen aan!
 Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
