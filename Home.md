@@ -6,8 +6,10 @@ In deze repository zijn de cursushandleiding, de presentaties van de theorieless
 Let op: tijdens de collegeweken kunnen er nog labopdrachten en uitwerkingen toegevoegd c.q. gewijzigd worden. Check dus iedere week even opnieuw of er nog wijzigingen zijn. 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-## ELE2 Cursushandleiding
+## Voor je begint: pas je browserinstellingen aan!
+Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
 
+## ELE2 Cursushandleiding
 [Cursushandleiding ELE2 studiejaar 2026-2027](Cursushandleiding_ELE2_2026-2027.pdf)
 
 ## Handouts van de presentaties in de theorielessen
