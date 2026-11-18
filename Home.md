@@ -18,14 +18,14 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
-| [presentatie_wk1.pdf](presentaties/ELE2_Week1_slides.pdf)          | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode  | 2026 |
-| [presentatie_wk2.pdf](presentaties/ELE20_Week2_slides.pdf)          | Presentatie van week 2: Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties                                    | 2021 |
-| [presentatie_wk3.pdf](presentaties/ELE20_Week3_slides.pdf)          | Presentatie van week 3: Opamps                                                                                                    | 2021 |
-| [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model                                                                          | 2020 |
-| [presentatie_wk4-2.pdf](presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model                                                                          | 2020 |
-| [presentatie_wk5.pdf](presentaties/ELE20_Week5_C_L.pdf)             | Presentatie van week 5: Eigenschappen Spoel en Condensator                                                                        | 2020 |
-| [presentatie_wk6.pdf](presentaties/ELE20_Week6_AC_Complex.pdf)      | Presentatie van week 6: Complexe rekenwijze                                                                                       | 2020 |
-| [presentatie_wk7.pdf](presentaties/ELE20_Week7_Filters.pdf)         | Presentatie van week 7: Filters                                                                                                   | 2020 | 
+| [presentatie_wk1.pdf](presentaties/ELE2_Week1_slides.pdf)           | Presentatie van week 1: Wet van Ohm, bronnen en weerstanden, spanningsdeling, stroomdeling, Kirchhoff KVL + KCL, Knooppuntmethode  | 2026 |
+| [presentatie_wk2.pdf](presentaties/ELE2_Week2_slides.pdf)           | Presentatie van week 2: Kirchhoff KVL + KCL, Maasmethode, Thevenin, Norton, Brontransformaties                                     | 2026 |
+| [presentatie_wk3.pdf](presentaties/ELE2_Week3_slides.pdf)           | Presentatie van week 3: Opamps                                                                                                     | 2026 |
+| [presentatie_wk4-1.pdf](presentaties/ELE20_Week4_transistor_GSM.pdf)| Presentatie van week 4-1: Transistor Groot-signaal Model                                                                           | 2020 |
+| [presentatie_wk4-2.pdf](presentaties/ELE20_Week4_transistor_KSM.pdf)| Presentatie van week 4-2: Transistor Klein-signaal Model                                                                           | 2020 |
+| [presentatie_wk5.pdf](presentaties/ELE20_Week5_C_L.pdf)             | Presentatie van week 5: Eigenschappen Spoel en Condensator                                                                         | 2020 |
+| [presentatie_wk6.pdf](presentaties/ELE20_Week6_AC_Complex.pdf)      | Presentatie van week 6: Complexe rekenwijze                                                                                        | 2020 |
+| [presentatie_wk7.pdf](presentaties/ELE20_Week7_Filters.pdf)         | Presentatie van week 7: Filters                                                                                                    | 2020 | 
 
 ## Uitwerkingen opgaven boek Hambley
 
@@ -80,8 +80,8 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | Pdf | Opmerkingen en verwijzingen | Versie |
 |---|---|---|
 | [Lab1: Kirchhoff, superpositie en Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf) | Labopdracht van week 1 | 2026 |
-| [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2025 |
-| [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2021 |
+| [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2026 |
+| [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2026 |
 | [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2021 |
 | [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2021 |
 | [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)              | Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](practica/LTSpice/TIP122.zip)* | 2021 |
