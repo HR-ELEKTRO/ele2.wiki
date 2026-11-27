@@ -82,8 +82,8 @@ Voordat de praktijkles begint doe je de voorbereiding zoals aangegeven in de opd
 | [Lab1: Kirchhoff, superpositie en Thevenin](practica/Lab1_Kirchhoff_Superpositie_Thevenin.pdf) | Labopdracht van week 1 | 2026 |
 | [Lab2: De diode en de gelijkrichter](practica/Lab2_Diode.pdf)                                  | Labopdracht van week 2 | 2026 |
 | [Lab3: De opamp deel 1 - Basisschakelingen](practica/Lab3_Opamp1.pdf)                          | Labopdracht van week 3 | 2026 |
-| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2021 |
-| [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2021 |
+| [Lab4: De opamp deel 2 - Uitgebreidere schakelingen](practica/Lab4_Opamp2.pdf)                 | Labopdracht van week 4 | 2026 |
+| [Lab5: De transistor als schakelaar](practica/Lab5_Transistor_als_Schakelaar.pdf)              | Labopdracht van week 5 | 2026 |
 | [Lab6: De transistor als versterker](practica/Lab6_Transistor_als_Versterker.pdf)              | Labopdracht van week 6 - Het model van de TIP122 voor LTSpice: [TIP122.zip](practica/LTSpice/TIP122.zip)* | 2021 |
 | [Lab7: Filters met weerstanden, condenstoren, spoelen en opamps](practica/Lab7_Filters.pdf)    | Labopdracht van week 7 | 2021 |
 | [Lab8: Een simpele analoog naar digitaal converter](practica/Lab8_ADC.pdf)                     | Labopdracht van week 8 | 2020 |
