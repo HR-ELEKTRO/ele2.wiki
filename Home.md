@@ -35,7 +35,7 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 | [Hambley H2](opgaven/H2_Uitwerkingen.pdf)  | Uitwerkingen opgaven Hoofdstuk 2  |
 | [Hambley H12](opgaven/H12_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 12 |
 | [Hambley H13](opgaven/H13_Uitwerkingen.pdf)| Uitwerkingen opgaven Hoofdstuk 13 |
-| [Proeftoets week 5](opgaven/ProefToets_Week5_uitwerking.pdf)| Uitwerkingen proeftoets week 5 |
+<!--  | [Proeftoets week 5](opgaven/ProefToets_Week5_uitwerking.pdf)| Uitwerkingen proeftoets week 5 | -->
 | [Extra opgaven week 5](opgaven/Week5_extra opgaven.pdf)| Extra opgaven week 5 |
 | [Extra opgaven week 6](opgaven/Week6_extra opgaven.pdf)| Extra opgaven week 6 |
 
