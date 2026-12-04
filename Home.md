@@ -27,7 +27,7 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 | [presentatie_wk6.pdf](presentaties/ELE20_Week6_AC_Complex.pdf)      | Presentatie van week 6: Complexe rekenwijze                                                                                        | 2020 |
 | [presentatie_wk7.pdf](presentaties/ELE20_Week7_Filters.pdf)         | Presentatie van week 7: Filters                                                                                                    | 2020 | 
 
-## Uitwerkingen opgaven boek Hambley
+## Uitwerkingen opgaven boek  Hambley
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
