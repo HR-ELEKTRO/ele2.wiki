@@ -38,6 +38,7 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 <!--  | [Proeftoets week 5](opgaven/ProefToets_Week5_uitwerking.pdf)| Uitwerkingen proeftoets week 5 | 
 | [Extra opgaven week 5](opgaven/Week5_extra opgaven.pdf)| Extra opgaven week 5 |
 | [Extra opgaven week 6](opgaven/Week6_extra opgaven.pdf)| Extra opgaven week 6 | -->
+De proeftoets van week 5 met uitwerkingen is te vinden op brightspace.
 
 ## Oude tentamens met uitwerkingen
 Let op: Als voorbereiding op het tentamen maak je eerst de huiswerkopgaven uit Hambley.
